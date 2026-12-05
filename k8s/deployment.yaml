@@ -13,13 +13,7 @@ spec:
         app: devops-app
     spec:
       containers:
-      - name: devops-app
-        image: rahulguthi/devops-app:v1
-        ports:
-        - containerPort: 8080
-        livenessProbe:
-          httpGet:
-            path: /actuator/health
-            port: 8080
-          initialDelaySeconds: 30
-          periodSeconds: 10
+        - name: devops-app
+          image: rahulguthi/devops-app:latest
+          ports:
+            - containerPort: 8080
