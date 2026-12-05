@@ -1,6 +1,8 @@
 # End-to-End DevOps Project 🚀
 
 ## Tools
+- Git
+- GitHub 
 - Maven
 - Jenkins
 - Docker
